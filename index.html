@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
   </head>
   <body>
     <div class="bg-grid" aria-hidden="true"></div>
@@ -37,12 +37,12 @@
         <h1>Hari Krishna Prakash</h1>
         <p class="lede">
           Senior Applications Engineer with 10+ years of experience and a focus on Backend Architecture—designing distributed systems,
-          high-throughput event pipelines, and resilient multi-cloud services for the Fintech and Payments domain.
+          high-throughput ingestion pipelines, and resilient multi-cloud services.
         </p>
         <div class="hero-actions">
           <a class="btn primary" href="#projects">View Projects</a>
           <a class="btn" href="#projects">View Case Studies</a>
-          <a class="btn" href="resume-paper.html" target="_blank">View Resume (Print-Ready)</a>
+          <a class="btn" href="pages/resume-paper.html" target="_blank">View Resume (Print-Ready)</a>
         </div>
         <ul class="meta-list">
           <li><span>Location</span><strong>Tokyo, Japan</strong></li>
@@ -65,8 +65,8 @@
             <time>Feb 2024 - Present</time>
           </div>
           <ul>
-            <li>Architected a production-grade Swing Analysis platform in the <strong>Rakuten GORA</strong> app; implemented an Event-Driven Architecture (EDA) using Debezium CDC to capture database changes, triggering downstream model orchestration with data scientists and cross-functional teams, and ensuring resilient multi-cloud delivery.</li>
-            <li>Engineered a 'Watchdog' resiliency service to mitigate silent failures and uphold platform security and reliability standards in the Azure Malware Scanning pipeline; implemented a background 'Sweeper' to identify and auto-recover transactions stuck in scanning states, ensuring 100% processing completion.</li>
+            <li>Architected a production-grade Swing Analysis platform in the <strong>Rakuten GORA</strong> app; implemented an Event-Driven Architecture (EDA) using Debezium CDC to capture database changes, triggering downstream ML model orchestration and resilient multi-cloud delivery.</li>
+            <li>Engineered a 'Watchdog' resiliency service to mitigate silent failures in the Azure Malware Scanning pipeline; implemented a background 'Sweeper' to identify and auto-recover transactions stuck in scanning states, ensuring 100% processing completion.</li>
             <li>Engineered multi-cloud resiliency with Azure Front Door and load-balancing across AKS and Rakuten One Cloud routing paths.</li>
             <li>Managed controlled releases through manually triggered Argo Workflows (revision/image parameters), shared values.yaml updates, Argo CD syncs, and Helm chart customization; maintained 100% release reliability.</li>
             <li>Integrated a C-based FFmpeg/JPEG media processing pipeline wrapped in Java for video analysis and frame extraction, sustaining 10k+ videos with ~99% valid-input success.</li>
@@ -80,7 +80,7 @@
             <time>Mar 2023 - Feb 2024</time>
           </div>
           <ul>
-            <li>Centralized logging configuration to establish observability standards and simplify operations for engineering teams.</li>
+            <li>Centralized logging configuration to simplify operations and debugging for engineering teams.</li>
             <li>Migrated legacy services to a cloud-based platform using Java, Docker, and OpenShift.</li>
             <li>Implemented API gateway capabilities with Spring Cloud Gateway for edge routing.</li>
           </ul>
@@ -128,8 +128,8 @@
             <p class="stack">Stack: Java, Kotlin, Spring Boot, Debezium, FFmpeg/JPEG (C + Java wrapper), Azure Blob Storage, Event Hubs, Event Grid, Azure MySQL, ACR, AKS, Argo Workflows, Argo CD, Helm, GCP integrations</p>
             <div class="project-links">
               <a href="https://global.rakuten.com/corp/" target="_blank" rel="noopener" aria-label="Rakuten corporate website">Rakuten</a>
-              <a href="swing-analysis.html" aria-label="Swing Analysis case study">Case Study: Swing Analysis</a>
-              <a href="azure-resiliency.html" aria-label="Watchdog Resiliency case study">Case Study: Cloud Resiliency</a>
+              <a href="case-studies/swing-analysis.html" aria-label="Swing Analysis case study">Case Study: Swing Analysis</a>
+              <a href="case-studies/azure-resiliency.html" aria-label="Watchdog Resiliency case study">Case Study: Cloud Resiliency</a>
             </div>
           </article>
 
@@ -157,7 +157,7 @@
             <p class="stack">Stack: Java, React, GraphQL, CloudEvents, AMQ, PostgreSQL</p>
             <div class="project-links">
               <a href="https://www.paypal.com/" target="_blank" rel="noopener" aria-label="PayPal website">PayPal</a>
-              <a href="paypal-state-management.html" aria-label="Distributed State Management case study">Case Study: State Management</a>
+              <a href="case-studies/paypal-state-management.html" aria-label="Distributed State Management case study">Case Study: State Management</a>
             </div>
           </article>
         </div>
@@ -222,7 +222,7 @@
         <div class="skills-grid">
           <article>
             <h3>Backend & Languages</h3>
-            <p>Java [GraalVM], Kotlin, Functional Programming, Spring Boot / Security / Batch, JOOQ, GraphQL / REST, SQL, Event Sourcing / CQRS, Debezium (CDC)</p>
+            <p>Java [GraalVM], Kotlin, Functional Programming, Spring Boot / Security / Batch, JOOQ, GraphQL / REST, SQL, Debezium (CDC)</p>
           </article>
           <article>
             <h3>Cloud & Infrastructure</h3>
@@ -278,6 +278,6 @@
     </footer>
 
     <script data-goatcounter="https://hkpdev.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-    <script src="script.js"></script>
+    <script src="assets/js/script.js"></script>
   </body>
 </html>
